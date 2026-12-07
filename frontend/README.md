@@ -1,5 +1,33 @@
 # Getting Started with Create React App
 
+## Live fresher job feed
+
+The job board reads listings from the public Telegram preview for
+`OffCampusJobs4u.com` (`https://t.me/offcampusjobs4u`). The backend checks the
+latest 24 posts every 15 minutes, skips posts older than 45 days, and includes
+only listings whose text indicates fresher, graduate, internship, or
+entry-level eligibility. It follows linked job articles to find a direct
+application URL; if none is present, the article link is shown instead.
+
+Run the backend and frontend in separate terminals:
+
+```text
+cd backend
+npm install
+npm start
+```
+
+```text
+cd frontend
+npm install
+npm start
+```
+
+Set `REACT_APP_API_URL` when the backend is hosted somewhere other than
+`http://localhost:5000`. The Telegram source is a public web preview rather
+than an official Telegram channel API, so sync status is shown in the app if
+the public page is unavailable or changes format.
+
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
 ## Available Scripts
